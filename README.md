@@ -1,5 +1,7 @@
 <p align="center"><img src="page/logo.png" alt="Ski Resort Tycoon" width="420"></p>
 
+<h1 align="center">Ski Resort Tycoon™</h1>
+
 <p align="center"><b>Construis et dirige ta station de ski, seul ou jusqu'à 4 joueurs.</b></p>
 
 ![La station au soir](page/soir.jpg)
@@ -28,3 +30,7 @@ Build and run your own ski resort, alone or with up to 4 players.
 1. Run the installer you downloaded.
 2. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**: the game does not have a paid signature yet.
 3. Click **Install**. From then on, the game updates itself every time you start it.
+
+---
+
+<sub>Ski Resort Tycoon™ © 2026-2027 Tom Besson. Tous droits réservés / All rights reserved.</sub>
